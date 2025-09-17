@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: ms-api-customer
+  azure:
+    cosmos:
+       uri: ${COSMOS_URI:your-cosmos-uri}
+       key: ${COSMOS_KEY:your-cosmos-key}
+       database:  ${COSMOS_DATABASE:db-azure-cosmos}
+eventhub:
+  enabled: false   # true si usar sender real
+  connection-string: ${cn:your-cn}
+  hub-name:  ${HUB_NAME:anrko-event-hubs}
+region: "este2"   # ejemplo; se puede cargar desde config map en k8s
+logging:
+  level:
+    root: INFO
+    com.example: DEBUG
